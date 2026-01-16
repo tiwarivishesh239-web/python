@@ -1,0 +1,5 @@
+age = int(input("enter age"))
+if age>13 and age<19:
+    print("teenager")
+else:
+    print("not teenager")
